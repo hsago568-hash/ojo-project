@@ -1,0 +1,124 @@
+{
+  "component_manifest_path": "prototype/delivery/artifacts/component-manifest.json",
+  "components": [
+    {
+      "component_id": "retro-tv-player",
+      "export": "RetroTvPlayer",
+      "kind": "product",
+      "navigation_targets": [],
+      "path": "prototype/src/components/RetroTvPlayer.tsx",
+      "props": [
+        {
+          "name": "className",
+          "required": false,
+          "type": "string | undefined"
+        },
+        {
+          "name": "diskState",
+          "required": false,
+          "type": "\"out\" | \"inserting\" | \"inserted\" | undefined"
+        },
+        {
+          "name": "isGenerating",
+          "required": false,
+          "type": "boolean | undefined"
+        },
+        {
+          "name": "onDiskInserted",
+          "required": false,
+          "type": "(() => void) | undefined"
+        },
+        {
+          "name": "pattern",
+          "required": false,
+          "type": "PatternType | null | undefined"
+        },
+        {
+          "name": "tvState",
+          "required": false,
+          "type": "\"off\" | \"preview\" | \"playing\" | undefined"
+        }
+      ],
+      "type": "({ isGenerating, pattern, diskState, tvState, className, onDiskInserted }: RetroTvPlayerProps) => import(\"/workspace/prototype/node_modules/.pnpm/@types+react@18.3.29/node_modules/@types/react/jsx-runtime\").JSX.Element",
+      "usage_pages": [
+        "home",
+        "received"
+      ]
+    }
+  ],
+  "exports": [
+    "PATTERNS",
+    "PatternType",
+    "RetroTvPlayer",
+    "RetroTvPlayerProps"
+  ],
+  "file_count": 4,
+  "files": [
+    {
+      "byte_count": 9122,
+      "component_id": "retro-tv-player",
+      "evidence_source": "build_shared_workspace",
+      "export": "RetroTvPlayer",
+      "line_count": 185,
+      "ownership": "generate_shared_component_kit/build_shared",
+      "path": "prototype/src/components/RetroTvPlayer.tsx",
+      "read_when": "Before editing this shared component or changing the manifest contract that describes it.",
+      "responsibility": "Implements the public shared component contract for retro-tv-player.",
+      "role": "shared_component_source",
+      "sha256": "3cef17c38fbbfd050368013a149a2d61080a631c28cfe83876820cd773f0b034",
+      "source_contract": {
+        "component_id": "retro-tv-player",
+        "component_signature": "export function RetroTvPlayer({ isGenerating = false, pattern = null, diskState = 'out', tvState = 'off', className = '', onDiskInserted }: RetroTvPlayerProps)",
+        "export": "RetroTvPlayer",
+        "path": "prototype/src/components/RetroTvPlayer.tsx",
+        "public_types": [
+          "export type PatternType = 'wave' | 'grid' | 'dots' | 'diagonal' | 'concentric' | 'zigzag' | 'diamond' | 'noise';",
+          "export interface RetroTvPlayerProps { isGenerating?: boolean; pattern?: PatternType | null; diskState?: 'out' | 'inserting' | 'inserted'; tvState?: 'off' | 'preview' | 'playing'; className?: string; onDiskInserted?: () => void; }"
+        ],
+        "schema": "prototype.shared_component_source_contract.v1",
+        "source_sha256": "3cef17c38fbbfd050368013a149a2d61080a631c28cfe83876820cd773f0b034"
+      }
+    },
+    {
+      "byte_count": 33,
+      "evidence_source": "build_shared_workspace",
+      "line_count": 1,
+      "ownership": "generate_shared_component_kit/build_shared",
+      "path": "prototype/src/components/index.ts",
+      "read_when": "Before changing public shared exports or diagnosing @/components import failures.",
+      "responsibility": "Exports every public shared component imported by page workers through @/components.",
+      "role": "shared_barrel",
+      "sha256": "c5eaed2e4b09f2c02687bf4e00ba277f6cef11ea8abe2160cb87028ad56a08f1"
+    },
+    {
+      "byte_count": 2714,
+      "evidence_source": "build_shared_workspace",
+      "line_count": 110,
+      "ownership": "generate_shared_component_kit/build_shared",
+      "path": "prototype/src/global.css",
+      "read_when": "Before changing shared/global theme variables, resets, or shared style primitives.",
+      "responsibility": "Materializes the locked theme reset, global CSS variables, and shared visual primitives.",
+      "role": "shared_global_css",
+      "sha256": "ba1c7727e2df9ef3649537b1bb3b948d729956e55227bb07f5a53bcfa412ad5d"
+    },
+    {
+      "byte_count": 269,
+      "evidence_source": "build_shared_workspace",
+      "line_count": 6,
+      "ownership": "generate_shared_component_kit/build_shared",
+      "path": "prototype/src/fonts.css",
+      "read_when": "Before editing this shared-kit support source.",
+      "responsibility": "Implements shared component kit source used by the shared barrel.",
+      "role": "shared_support_source",
+      "sha256": "fcd09b2985f142a86e742781d1dbda889ab7162d99811eebf299ae8b5dfa21ad"
+    }
+  ],
+  "page_plan_contract": "compact_v1",
+  "schema": "prototype.shared_source_manifest.v1",
+  "shared_kit_entry_path": "prototype/src/components/index.ts",
+  "source": "build_shared",
+  "source_manifest_path": "prototype/delivery/artifacts/component-sources.json",
+  "source_root": "prototype/src/components",
+  "verified_at": "2026-11-19T09:14:53Z",
+  "verified_by": "build_shared"
+}

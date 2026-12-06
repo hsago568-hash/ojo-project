@@ -1,0 +1,140 @@
+{
+  "colors": {
+    "background-app": "#F5EBDD",
+    "text-primary": "#2C1810",
+    "text-secondary": "rgba(44, 24, 16, 0.65)",
+    "border-subtle": "rgba(44, 24, 16, 0.15)",
+    "border-focus": "#2C1810",
+    "button-bg": "#2C1810",
+    "button-text": "#F5EBDD",
+    "tv-body": "#EAE2D7",
+    "tv-screen": "#1A1A1A"
+  },
+  "cssVariables": {
+    "--content-max-width": "1200px",
+    "--radius-base": "8px",
+    "--radius-lg": "16px",
+    "--radius-tv": "24px",
+    "--radius-screen": "12px",
+    "--nav-height": "80px"
+  },
+  "typography-language": {
+    "display": {
+      "family": "\"Instrument Serif\", serif",
+      "purpose": "插画感大标题与装饰性衬线文字",
+      "coverage": "Latin",
+      "weights": [400],
+      "source_type": "google-fonts",
+      "locator": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;1,400&display=swap",
+      "fallback": "serif"
+    },
+    "body": {
+      "family": "\"DM Sans\", sans-serif",
+      "purpose": "表单、正文与功能性文本",
+      "coverage": "Latin",
+      "weights": [400, 500],
+      "source_type": "google-fonts",
+      "locator": "https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;1,400;1,500&display=swap",
+      "fallback": "sans-serif"
+    }
+  },
+  "typography": {
+    "roles": {
+      "display": {
+        "font-family": "\"Instrument Serif\", serif",
+        "font-size": "clamp(48px, 6vw, 96px)",
+        "font-weight": "400",
+        "line-height": "1",
+        "letter-spacing": "-0.02em"
+      },
+      "h2": {
+        "font-family": "\"Instrument Serif\", serif",
+        "font-size": "clamp(32px, 4vw, 48px)",
+        "font-weight": "400",
+        "line-height": "1.1",
+        "letter-spacing": "-0.01em"
+      },
+      "body": {
+        "font-family": "\"DM Sans\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "1.5",
+        "letter-spacing": "0"
+      },
+      "utility": {
+        "font-family": "\"DM Sans\", sans-serif",
+        "font-size": "14px",
+        "font-weight": "500",
+        "line-height": "1.4",
+        "letter-spacing": "0.01em"
+      },
+      "slogan": {
+        "font-family": "\"Instrument Serif\", serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "font-style": "italic",
+        "line-height": "1.4",
+        "letter-spacing": "0.02em"
+      }
+    }
+  },
+  "spacing": {
+    "spacing-micro": "4px",
+    "spacing-tight": "8px",
+    "spacing-snug": "16px",
+    "spacing-base": "24px",
+    "spacing-comfortable": "32px",
+    "spacing-loose": "48px",
+    "spacing-section": "80px",
+    "spacing-macro": "120px"
+  },
+  "visual-signature": {
+    "must-preserve": [
+      {
+        "element": "3D TV Player",
+        "recipe": "CSS 3D perspective 构造的复古 CRT 电视机外形，带有圆角 (var(--radius-tv))，米白色 (tv-body) 材质带有轻微的内阴影模拟厚度，屏幕 (tv-screen) 内凹。",
+        "evidence": "Original request: 用纯 CSS 实现一台复古 CRT 电视机外形的播放器",
+        "locator": "Right column"
+      },
+      {
+        "element": "Randomized Disk Pattern",
+        "recipe": "8款随机纯 CSS/SVG 纹样展示，应用在屏幕内预览及下方的物理磁盘元素上。",
+        "evidence": "Original request: 磁盘纹样（8款，纯 CSS/SVG），屏幕区域内显示预览，下方磁盘贴合纹样。"
+      }
+    ]
+  },
+  "accessibility": {
+    "contrast_pairs": [
+      {
+        "usage": "Body Text",
+        "foreground": "var(--text-primary)",
+        "background": "var(--background-app)",
+        "content_kind": "text",
+        "font_size_px": 16,
+        "font_weight": 400
+      },
+      {
+        "usage": "Secondary Text",
+        "foreground": "var(--text-secondary)",
+        "background": "var(--background-app)",
+        "content_kind": "text",
+        "font_size_px": 14,
+        "font_weight": 400
+      },
+      {
+        "usage": "Primary Button Text",
+        "foreground": "var(--button-text)",
+        "background": "var(--button-bg)",
+        "content_kind": "text",
+        "font_size_px": 16,
+        "font_weight": 500
+      },
+      {
+        "usage": "TV Screen Pattern",
+        "foreground": "var(--background-app)",
+        "background": "var(--tv-screen)",
+        "content_kind": "ui_component"
+      }
+    ]
+  }
+}

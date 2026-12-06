@@ -1,0 +1,12 @@
+{
+  "components": [
+    {
+      "component_id": "retro-tv-player",
+      "path": "prototype/src/components/RetroTvPlayer.tsx",
+      "export": "RetroTvPlayer",
+      "ownership": [
+        "Provides the 3D TV rendering, pattern screens and physical disk component"
+      ]
+    }
+  ]
+}

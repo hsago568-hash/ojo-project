@@ -1,0 +1,39 @@
+{
+  "name": "prototype",
+  "version": "0.1.31",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "dev": "pnpm run typecheck && rspack serve",
+    "build": "pnpm run typecheck && rspack build",
+    "build:bundle": "tsx ./tools/build-page-bundle.ts",
+    "theme:classes": "tsx ./tools/build-theme-classes.ts",
+    "preview": "rspack preview"
+  },
+  "dependencies": {
+    "@rspack/cli": "2.0.3",
+    "@rspack/core": "2.0.3",
+    "autoprefixer": "10.4.23",
+    "clsx": "2.1.1",
+    "css-loader": "7.1.4",
+    "framer-motion": "12.29.0",
+    "lucide-react": "0.562.0",
+    "postcss": "8.5.6",
+    "postcss-loader": "8.2.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "style-loader": "4.0.0",
+    "tailwind-merge": "3.4.0",
+    "tailwindcss": "3.4.19",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "zustand": "4.5.7"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.37",
+    "@types/react": "18.3.29",
+    "@types/react-dom": "18.3.7"
+  }
+}

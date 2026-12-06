@@ -1,0 +1,2 @@
+-- Seed data for generated Supabase prototypes belongs here when a backend phase
+-- owns the change.

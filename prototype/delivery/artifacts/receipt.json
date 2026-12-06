@@ -1,0 +1,90 @@
+{
+  "changed_files": [
+    "prototype/delivery/artifacts/page-plan.json",
+    "prototype/src/pages/home/source/index.tsx",
+    "prototype/src/pages/received/source/index.tsx",
+    "prototype/src/pages/home/dist/home.html",
+    "prototype/src/pages/home/dist/home.js",
+    "prototype/src/pages/home/entry.page.tsx",
+    "prototype/src/pages/received/dist/received.html",
+    "prototype/src/pages/received/dist/received.js",
+    "prototype/src/pages/received/entry.page.tsx",
+    "prototype/src/components/RetroTvPlayer.tsx"
+  ],
+  "delivery_plan": {
+    "current_stage": "home",
+    "path": "prototype/delivery/artifacts/page-plan.json"
+  },
+  "delivery_review": {
+    "acceptance": {
+      "actual_source_sha256": "4a571a4ca81ae0791600ab086a7c8b70e94e2c751653105aa16c68e3848a55f2",
+      "evidence_kind": "source_diff_review_and_build",
+      "review": {
+        "preserve_passed": true,
+        "reason": "The after_source_files for RetroTvPlayer.tsx confirms the exact requested change at the Screen Content block (tvState !== 'off' guard, lines 128–132). The replacement wraps the former `<PatternDisplay pattern={displayPattern} />` in a ternary: when `mediaType === 'video' && mediaPreview` is truthy a `<video autoPlay loop muted playsInline src={mediaPreview} className=\"w-full h-full object-cover absolute inset-0\" style={{ filter: 'sepia(0.5) contrast(1.3) brightness(0.85) saturate(0.8)' }} />` is rendered; otherwise `<PatternDisplay pattern={displayPattern} />` is rendered as before. All preserve requirements are confirmed in the after source: (1) the z-20 screen-glare div (`bg-gradient-to-br from-white/15 … z-20 mix-blend-screen`) sits above the content area unchanged; (2) the z-10 CRT scanlines div (`absolute inset-0 z-10 pointer-events-none opacity-30`) sits above unchanged; (3) the off-state dim div (`absolute inset-0 bg-black/40 z-0`) is preserved; (4) the physical disk card's PatternDisplay + video/image preview block (lines ~177–180) is identical in before and after; (5) the 3D transform, hover, and disk-insertion animation logic is untouched; (6) the `mediaPreview` and `mediaType` props destructured in the function signature remain unchanged. The diff touches only the 12-line Screen Content block and no other lines.",
+        "source_sha256": "0edceea8234e7deb6633a628489134dcb6cf6adfa36dc7e40bbaeb651592ccba",
+        "target_passed": true
+      },
+      "scope_passed": true,
+      "target_passed": true,
+      "unexpected_paths": []
+    },
+    "builds": {
+      "behavior_checks": {
+        "home": [],
+        "received": []
+      },
+      "complete": true,
+      "errors": [],
+      "stale_page_ids": []
+    },
+    "complete": true,
+    "contract": "compact_v1",
+    "edit_id": "eb84d1bcd9d4a6b1a8c777b368e1c7d08218b167f8574e53c86ff5f989af9dff",
+    "evidence_kind": "source_and_build",
+    "plan_path": "prototype/delivery/artifacts/page-plan.json",
+    "qualification_kind": "independent_edit_v1",
+    "qualified_page_ids": [
+      "home",
+      "received"
+    ]
+  },
+  "delivery_summary": {
+    "delivered": 2,
+    "failed": 0,
+    "planned": 2,
+    "status": "complete"
+  },
+  "mark_ready": {
+    "publish_step_id": "publish_prototype_dist",
+    "route_path": "/",
+    "stage_id": "home",
+    "status": "passed",
+    "summary": "prototype dist package assembled and validated by mark_prototype_stage_ready"
+  },
+  "page_stages": [
+    {
+      "id": "home",
+      "page_id": "home",
+      "path": "/",
+      "status": "online"
+    },
+    {
+      "id": "received",
+      "page_id": "received",
+      "path": "/received",
+      "status": "online"
+    }
+  ],
+  "routes": [
+    "/",
+    "/received"
+  ],
+  "stage_verification": {
+    "plan_path": "prototype/delivery/artifacts/page-plan.json",
+    "receipt_path": "prototype/delivery/artifacts/receipt.json",
+    "route_path": "/",
+    "stage_id": "home",
+    "status": "passed"
+  }
+}
